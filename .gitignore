@@ -1,0 +1,19 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.streamlit/
+
+# Sandbox directories
+week1/day02/sandbox/
+week1/day03/code/memory/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
